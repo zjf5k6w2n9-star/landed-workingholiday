@@ -118,6 +118,13 @@
   .plainlist li:first-child{border-top:1px solid var(--line);}
   .plainlist .mark{color:var(--ttc-red); font-weight:700; flex:none; width:1.2em;}
   .free-note{margin-top:14px; font-size:0.86rem; color:#4a4a52;}
+
+  /* HIG adjustments (2026-12): contrast, tap targets */
+  :root{--brass-text:#7D5F36;}
+  .card .num, .price-sub{color:var(--brass-text);}
+  .contact .section-label{color:var(--brass);}
+  .brand{min-height:44px;}
+  .back{display:inline-block; padding:12px 0; border-bottom:none; text-decoration:underline; text-decoration-color:var(--line); text-underline-offset:5px;}
 </style>
 </head>
 <body>

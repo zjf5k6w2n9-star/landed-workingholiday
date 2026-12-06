@@ -112,6 +112,13 @@
 
   footer{padding:36px 0 46px; font-size:0.78rem; color:#6b6b72; border-top:1px solid var(--line);}
   footer .wrap{display:flex; flex-direction:column; gap:8px;}
+
+  /* HIG adjustments (2026-12): contrast, tap targets */
+  :root{--brass-text:#7D5F36;}
+  .card .num, .price-sub{color:var(--brass-text);}
+  .contact .section-label{color:var(--brass);}
+  .brand{min-height:44px;}
+  .back{display:inline-block; padding:12px 0; border-bottom:none; text-decoration:underline; text-decoration-color:var(--line); text-underline-offset:5px;}
 </style>
 </head>
 <body>

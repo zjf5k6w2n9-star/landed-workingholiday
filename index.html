@@ -262,6 +262,19 @@
   .contact-chip{text-align:center; overflow-wrap:anywhere;}
   @media (max-width:480px){.contact-chip{padding:13px 10px; font-size:0.84rem;}}
   .partner-teaser-2{padding-top:0;}
+
+  /* HIG adjustments (2026-12): contrast, tap targets, small text */
+  :root{--brass-text:#7D5F36;}
+  .tl-tag, .mc-t, .pt-sub, .price-note, .about .cred-body .d1-t{color:var(--brass-text);}
+  .mc-last .mc-t{color:var(--ttc-red);}
+  .price-was{color:#6b6b72;}
+  .cta .section-label{color:var(--brass);}
+  .langtoggle button{min-height:44px; padding:0 18px;}
+  .btn-ghost{display:inline-block; padding:12px 0; border-bottom:none; text-decoration:underline; text-decoration-color:rgba(255,255,255,0.4); text-underline-offset:5px;}
+  .cf-row input, .cf-row select{min-height:44px;}
+  .area-note, .rc-note{font-size:0.82rem;}
+  .price-card .badge{font-size:0.72rem;}
+  .pt-side .pt-sub{color:var(--brass-text);}
 </style>
 </head>
 <body>
