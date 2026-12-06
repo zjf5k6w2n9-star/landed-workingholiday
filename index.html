@@ -275,6 +275,16 @@
   .area-note, .rc-note{font-size:0.82rem;}
   .price-card .badge{font-size:0.72rem;}
   .pt-side .pt-sub{color:var(--brass-text);}
+
+  /* Material 3 adjustments (2026-12): 48dp targets, 3:1 boundaries for clustered controls and fields */
+  .langtoggle button{min-height:48px;}
+  .btn-ghost{padding:13px 0;}
+  .plan-btn{min-height:48px; display:flex; align-items:center; justify-content:center;}
+  .pt-link{min-height:48px; display:inline-flex; align-items:center;}
+  .cf-row input, .cf-row select{min-height:48px;}
+  .contact-chip{border-color:rgba(234,237,242,0.45);}
+  .cf-row input, .cf-row select, .cf-row textarea{border-color:rgba(234,237,242,0.45);}
+  .about .creds summary{min-height:48px;}
 </style>
 </head>
 <body>
@@ -314,6 +324,8 @@
     </div>
   </div>
 </header>
+
+<main>
 
 <section class="philosophy">
   <div class="wrap">
@@ -627,6 +639,8 @@
     </form>
   </div>
 </section>
+
+</main>
 
 <footer>
   <div class="wrap">
